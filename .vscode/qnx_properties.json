@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "template": {
+    "projectId": "distributed-rate-limiter",
+    "artifactName": "distributed-rate-limiter",
+    "buildType": "Unknown",
+    "archlist": "x86_64,aarch64le",
+    "artifactType": "Executable"
+  }
+}
